@@ -1,0 +1,159 @@
+import telebot
+from telebot import types
+
+bot = telebot.TeleBot('2138053385:AAGIvc8aIhyq_BBOHBAYV5WIl8gVCIh792g')
+
+@bot.message_handler(commands=['start', 'start@Bots_StoreroBot'])
+def button_lesson(message):
+	markup = types.InlineKeyboardMarkup(row_width=2)
+
+	button_1 = types.InlineKeyboardButton("Support Group", url='t.me/BotsStoreSupport')
+	button_2 = types.InlineKeyboardButton("My Developer", url='t.me/Qarvos')
+
+
+
+	markup.add(button_1, button_2)
+
+	bot.send_message(message.chat.id, f'Hello {message.from_user.first_name} \nI am Store of bots. With me you can find a lot of bots in there.All you have to do is write /bots.\nIf there is not any bot,You can communicate with developer.', reply_markup=markup)
+	bot.forward_message(1110913967,message.chat.id ,message.message_id)
+@bot.message_handler(commands=['bots', 'bots@Bots_StoreroBot'])
+def button_bot(message):
+
+	markup_1 = types.InlineKeyboardMarkup(row_width=3)
+
+	button_3 = types.InlineKeyboardButton("Group Manager Bots", callback_data='manager')
+	button_4 = types.InlineKeyboardButton("Game Bots", callback_data='game')
+	button_5 = types.InlineKeyboardButton("Robot Killer Bots", callback_data='killer')
+	button_6 = types.InlineKeyboardButton("Translator Bots", callback_data='translate')
+	button_7 = types.InlineKeyboardButton("Chat Bots", callback_data='chat')
+	button_8 = types.InlineKeyboardButton("Telegram's Own Bots", callback_data='telegram')
+	button_9 = types.InlineKeyboardButton("Developer Bots", callback_data='developer')
+	button_0 = types.InlineKeyboardButton("Bot Developing Bots", callback_data='botset')
+	button_11 = types.InlineKeyboardButton("Info Bots", callback_data='info')
+	button_12 = types.InlineKeyboardButton("Privacy Bots", callback_data='private')
+
+
+	markup_1.add(button_3, button_4, button_5, button_6, button_7, button_8, button_9, button_0, button_11, button_12)
+
+	bot.send_message(message.chat.id, "          Bot Categories          ", reply_markup=markup_1)
+	bot.delete_message(message.chat.id, message.message_id)
+
+@bot.message_handler(commands=['version', 'version@Bots_StoreroBot'])
+def version(message):
+	bot.send_message(message.chat.id, 'Bot version: 1.4.3\nCompiler: Python 3.10.0\nIf you saw a bug in the bot or you have an idea for the bot,please send your message to @Qarvos')
+	bot.delete_message(message.chat.id, message.message_id)
+@bot.callback_query_handler(func=lambda call: True)
+def callback(call):
+	if call.message:
+		if call.data == 'manager':
+			markup_3 = types.InlineKeyboardMarkup(row_width=3)
+
+			button_31 = types.InlineKeyboardButton("Group Help", url='t.me/GroupHelpBot')
+			button_32 = types.InlineKeyboardButton("Rose", url='t.me/MissRose_bot')
+			button_33 = types.InlineKeyboardButton("Combot", url='t.me/combot')
+			button_34 = types.InlineKeyboardButton("Marie", url='t.me/BanhammerMarie_bot')
+			button_35 = types.InlineKeyboardButton("Katrina", url='t.me/nicksizbot')
+
+			markup_3.add(button_31, button_32, button_33, button_34, button_35)
+
+			bot.send_message(call.message.chat.id, 'Group Manager Bots', reply_markup=markup_3)
+		elif call.data == 'game':
+			markup_4 = types.InlineKeyboardMarkup(row_width=2)
+
+			button_41 = types.InlineKeyboardButton("Gamee", url='t.me/gamee')
+			button_42 = types.InlineKeyboardButton("GameBot", url='t.me/gamebot')
+			button_43 = types.InlineKeyboardButton("Clash Royale Stats", url='t.me/ClashRoyaleStats_bot')
+			button_44 = types.InlineKeyboardButton("Delta Game", url='t.me/deltagameazbot')
+			button_45 = types.InlineKeyboardButton("Chameleon Bot", url='t.me/chameleongame_bot')
+			button_46 = types.InlineKeyboardButton("Tic Tac Toe Bot", url='t.me/xoBot')
+
+			markup_4.add(button_41, button_42, button_43, button_44, button_45, button_46)
+
+			bot.send_message(call.message.chat.id, 'Game Bots', reply_markup=markup_4)
+		elif call.data == 'killer':
+			markup_5 = types.InlineKeyboardMarkup(row_width=1)
+
+			button_51 = types.InlineKeyboardButton("Shieldy", url='t.me/shieldy_bot')
+
+			markup_5.add(button_51)
+
+			bot.send_message(call.message.chat.id, 'Robot Killer Bots', reply_markup=markup_5)
+		elif call.data == 'translate':
+			markup_6 = types.InlineKeyboardMarkup(row_width=3)
+
+			button_61 = types.InlineKeyboardButton("Language Translator", url='t.me/lang_translate_bot')
+			button_62 = types.InlineKeyboardButton("TRANSLATE BOT", url='t.me/GoogleTrRobot')
+			button_63 = types.InlineKeyboardButton("Google Çeviri", url='t.me/googleceviribot')
+			button_64 = types.InlineKeyboardButton("Easy Translate Bot", url='t.me/easy_rubot')
+			button_65 = types.InlineKeyboardButton("Yandex.Translate", url='t.me/YTranslateBot')
+			button_66 = types.InlineKeyboardButton("Google Translate Bot", url='t.me/Googletranslateitbot')
+			button_67 = types.InlineKeyboardButton("Translator Bot", url='t.me/language_translator_bot')
+
+			markup_6.add(button_61, button_62, button_63, button_64, button_65, button_66, button_67)
+
+			bot.send_message(call.message.chat.id, 'Translator Bots', reply_markup=markup_6)
+		elif call.data == 'chat':
+			markup_7 = types.InlineKeyboardMarkup(row_width=1)
+
+			button_71 = types.InlineKeyboardButton("Qezenfer", url='t.me/qezenferai_bot')
+
+			markup_7.add(button_71)
+
+			bot.send_message(call.message.chat.id, 'Chat Bots', reply_markup=markup_7)
+		elif call.data == 'telegram':
+			markup_8 = types.InlineKeyboardMarkup(row_width=3)
+
+			button_81 = types.InlineKeyboardButton("BotFather (Father of all bots)", url='t.me/BotFather')
+			button_82 = types.InlineKeyboardButton("Stickers", url='t.me/Stickers')
+			button_83 = types.InlineKeyboardButton("Tenor GIF Search", url='t.me/gif')
+			button_84 = types.InlineKeyboardButton("Youtube Search", url='t.me/vid')
+			button_85 = types.InlineKeyboardButton("Youtube Bot", url='t.me/youtube')
+			button_86 = types.InlineKeyboardButton("VoteBot", url='t.me/vote')
+
+			markup_8.add(button_81, button_82, button_83, button_84, button_85, button_86)
+
+			bot.send_message(call.message.chat.id, 'Telegram`s Own Bots', reply_markup=markup_8)
+		elif call.data == 'developer':
+			markup_9 = types.InlineKeyboardMarkup(row_width=2)
+
+			button_91 = types.InlineKeyboardButton("Rextester", url='t.me/rextester_bot')
+			button_92 = types.InlineKeyboardButton("Rextester 2", url='t.me/rextester2_bot')
+			button_93 = types.InlineKeyboardButton("Programcı", url='t.me/proghramchi_important_bot')
+			button_94 = types.InlineKeyboardButton("Programlama Dilleri", url='t.me/programlama_bot')
+			button_95 = types.InlineKeyboardButton("GitHub", url='t.me/GitHubBot')
+
+			markup_9.add(button_91, button_92, button_93, button_94, button_95)
+
+			bot.send_message(call.message.chat.id, 'Developer Bots', reply_markup=markup_9)
+		elif call.data == 'botset':
+			markup_0 = types.InlineKeyboardMarkup(row_width=2)
+
+			button_01 = types.InlineKeyboardButton("Livegram Bot", url='t.me/LivegramBot')
+			button_02 = types.InlineKeyboardButton("Manybot", url='t.me/Manybot')
+			button_03 = types.InlineKeyboardButton("Menu Builder Bot", url='t.me/MenuBuilderBot')
+			button_04 = types.InlineKeyboardButton("Nashra Bot Maker", url='t.me/cccclk_bot')
+
+			markup_0.add(button_01, button_02, button_03, button_04)
+
+			bot.send_message(call.message.chat.id, 'Bot Developing Bots', reply_markup=markup_0)
+		elif call.data == 'info':
+			markup_10 = types.InlineKeyboardMarkup(row_width=1)
+
+			button_101 = types.InlineKeyboardButton("KOVID BOT", url='t.me/infocoronabot')
+			button_102 = types.InlineKeyboardButton("Döviz Bot", url='t.me/DovizRobot')
+			
+			markup_10.add(button_101, button_102)
+
+			bot.send_message(call.message.chat.id, 'Info Bots', reply_markup=markup_10)
+		elif call.data == 'private':
+
+			markup_2 = types.InlineKeyboardMarkup(row_width=2)
+
+			button_24 = types.InlineKeyboardButton("Username Bot", url='t.me/username_bot')
+			button_25 = types.InlineKeyboardButton("IDBot", url='t.me/username_to_id_bot')
+
+			markup_2.add(button_24, button_25)
+
+			bot.send_message(call.message.chat.id, 'Privacy Bots', reply_markup=markup_2)
+
+bot.polling(none_stop=True)

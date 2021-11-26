@@ -14,7 +14,7 @@ def button_lesson(message):
 
 	markup.add(button_1, button_2)
 
-	bot.send_message(message.chat.id, f'Hello {message.from_user.first_name} \nI am Store of bots. With me you can find a lot of bots in there.All you have to do is write /bots.\nIf there is not any bot,You can communicate with developer.', reply_markup=markup)
+	bot.reply_to(message, f'Hello {message.from_user.first_name} \nI am Store of bots. With me you can find a lot of bots in there.All you have to do is write /bots.\nIf there is not any bot,You can communicate with developer.', reply_markup=markup)
 	bot.forward_message(1110913967,message.chat.id ,message.message_id)
 @bot.message_handler(commands=['bots', 'bots@Bots_StoreroBot'])
 def button_bot(message):

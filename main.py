@@ -22,7 +22,7 @@ def button_bot(message):
 
 	markup_1 = types.InlineKeyboardMarkup(row_width=3)
 
-	button_3 = types.InlineKeyboardButton("Group Manager Bots", callback_data='manager')
+	button_3 = types.InlineKeyboardButton("Group/Channel Manager Bots", callback_data='manager')
 	button_4 = types.InlineKeyboardButton("Game Bots", callback_data='game')
 	button_5 = types.InlineKeyboardButton("Robot Killer Bots", callback_data='killer')
 	button_6 = types.InlineKeyboardButton("Translator Bots", callback_data='translate')
@@ -59,9 +59,10 @@ def callback(call):
 			button_33 = types.InlineKeyboardButton("Combot", url='t.me/combot')
 			button_34 = types.InlineKeyboardButton("Marie", url='t.me/BanhammerMarie_bot')
 			button_35 = types.InlineKeyboardButton("Katrina", url='t.me/nicksizbot')
+			button_36 = types.InlineKeyboardButton("Controller Bot", url='t.me/ControllerBot')
 			
 
-			markup_3.add(button_31, button_32, button_33, button_34, button_35)
+			markup_3.add(button_31, button_32, button_33, button_34, button_35, button_36)
 
 			bot.send_message(call.message.chat.id, 'Group Manager Bots', reply_markup=markup_3)
 		elif call.data == 'game':
@@ -75,8 +76,11 @@ def callback(call):
 			button_46 = types.InlineKeyboardButton("Tic Tac Toe Bot", url='t.me/xoBot')
 			button_47 = types.InlineKeyboardButton("Hand Cricket Bot", url='t.me/HandCricket_Bot')
 			button_48 = types.InlineKeyboardButton("Akinator", url='t.me/aki_akinator_bot')
+			button_49 = types.InlineKeyboardButton("Chess Bot", url='t.me/ChessBot')
+			button_40 = types.InlineKeyboardButton("PokerBot", url='t.me/PokerBot')
+			button_401 = types.InlineKeyboardButton("CARD GAMES it/en/es/fa", url='t.me/cardgamesbot')
 
-			markup_4.add(button_41, button_42, button_43, button_44, button_45, button_46, button_47, button_48)
+			markup_4.add(button_41, button_42, button_43, button_44, button_45, button_46, button_47, button_48, button_49, button_40, button_401)
 
 			bot.send_message(call.message.chat.id, 'Game Bots', reply_markup=markup_4)
 		elif call.data == 'killer':
@@ -150,8 +154,9 @@ def callback(call):
 
 			button_101 = types.InlineKeyboardButton("Info Corona", url='t.me/infocoronabot')
 			button_102 = types.InlineKeyboardButton("Döviz Bot", url='t.me/DovizRobot')
+			button_103 = types.InlineKeyboardButton("Weather", url='t.me/the_weather_info_bot')
 			
-			markup_10.add(button_101, button_102)
+			markup_10.add(button_101, button_102, button_103)
 
 			bot.send_message(call.message.chat.id, 'Info Bots', reply_markup=markup_10)
 		elif call.data == 'private':
@@ -161,17 +166,19 @@ def callback(call):
 			button_24 = types.InlineKeyboardButton("Username Bot", url='t.me/username_bot')
 			button_25 = types.InlineKeyboardButton("IDBot", url='t.me/username_to_id_bot')
 			button_26 = types.InlineKeyboardButton("🔐 Secure Passwords", url='t.me/SecurePasswordsBot')
+			button_27 = types.InlineKeyboardButton("Strong Password Generator", url='t.me/strongpasswordgenerator_bot')
 
-			markup_2.add(button_24, button_25, button_26)
+			markup_2.add(button_24, button_25, button_26, button_27)
 
 			bot.send_message(call.message.chat.id, 'Privacy Bots', reply_markup=markup_2)
 		elif call.data == 'music':
 
-			markup_11 = types.InlineKeyboardMarkup(row_width=3)
+			markup_11 = types.InlineKeyboardMarkup(row_width=2)
 
 			button_110 = types.InlineKeyboardButton("Song", url='t.me/Songazbot')
+			button_111 = types.InlineKeyboardButton("🎵 Music Downloader", url='t.me/MusicDownloaderRobot')
 
-			markup_11.add(button_110)
+			markup_11.add(button_110, button_111)
 
 			bot.send_message(call.message.chat.id, 'Music Bots', reply_markup=markup_11)
 

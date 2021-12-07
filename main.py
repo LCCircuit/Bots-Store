@@ -94,7 +94,7 @@ def callback(call):
 			button_64 = types.InlineKeyboardButton("Easy Translate Bot", url='t.me/easy_rubot')
 			button_65 = types.InlineKeyboardButton("Yandex.Translate", url='t.me/YTranslateBot')
 			button_66 = types.InlineKeyboardButton("Google Translate Bot", url='t.me/Googletranslateitbot')
-			button_67 = types.InlineKeyboardButton("Translator Bot", url='t.me/language_translator_bot')
+			button_67 = types.InlineKeyboardButton("Translator-Bot", url='t.me/language_translator_bot')
 
 			markup_6.add(button_61, button_62, button_63, button_64, button_65, button_66, button_67)
 

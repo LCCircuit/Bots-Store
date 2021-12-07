@@ -35,7 +35,7 @@ def button_bot(message):
 	button_13 = types.InlineKeyboardButton("Music Bots", callback_data='music')
 
 
-	markup_1.add(button_3, button_4, button_5, button_6, button_7, button_8, button_9, button_0, button_11, button_12)
+	markup_1.add(button_3, button_4, button_5, button_6, button_7, button_8, button_9, button_0, button_11, button_12, button_13)
 
 	bot.send_message(message.chat.id, "          Bot Categories          ", reply_markup=markup_1)
 	bot.delete_message(message.chat.id, message.message_id)

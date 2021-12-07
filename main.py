@@ -138,7 +138,7 @@ def callback(call):
 			button_01 = types.InlineKeyboardButton("Livegram Bot", url='t.me/LivegramBot')
 			button_02 = types.InlineKeyboardButton("Manybot", url='t.me/Manybot')
 			button_03 = types.InlineKeyboardButton("Menu Builder Bot", url='t.me/MenuBuilderBot')
-			button_04 = types.InlineKeyboardButton("Nashra Bot Maker", url='t.me/cccclk_bot')
+			button_04 = types.InlineKeyboardButton("📬 Nashra Bot Maker", url='t.me/cccclk_bot')
 
 			markup_0.add(button_01, button_02, button_03, button_04)
 

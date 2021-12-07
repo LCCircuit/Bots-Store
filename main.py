@@ -42,7 +42,7 @@ def button_bot(message):
 
 @bot.message_handler(commands=['version', 'version@Bots_StoreroBot'])
 def version(message):
-	bot.send_message(message.chat.id, 'Bot version: 1.4.3\nCompiler: Python 3.10.0\nIf you saw a bug in the bot or you have an idea for the bot,please send your message to @Qarvos')
+	bot.send_message(message.chat.id, 'Bot version: 1.4.4\nCompiler: Python 3.10.0\nIf you saw a bug in the bot or you have an idea for the bot,please send your message to @Qarvos')
 	bot.delete_message(message.chat.id, message.message_id)
 @bot.message_handler(commands=['help', 'help@Bots_StoreroBot'])
 def help(message):
@@ -74,8 +74,9 @@ def callback(call):
 			button_45 = types.InlineKeyboardButton("Chameleon Bot", url='t.me/chameleongame_bot')
 			button_46 = types.InlineKeyboardButton("Tic Tac Toe Bot", url='t.me/xoBot')
 			button_47 = types.InlineKeyboardButton("Hand Cricket Bot", url='t.me/HandCricket_Bot')
+			button_48 = types.InlineKeyboardButton("Akinator", url='t.me/aki_akinator_bot')
 
-			markup_4.add(button_41, button_42, button_43, button_44, button_45, button_46, button_47)
+			markup_4.add(button_41, button_42, button_43, button_44, button_45, button_46, button_47  button_48)
 
 			bot.send_message(call.message.chat.id, 'Game Bots', reply_markup=markup_4)
 		elif call.data == 'killer':
@@ -168,7 +169,7 @@ def callback(call):
 
 			markup_11 = types.InlineKeyboardMarkup(row_width=3)
 
-			button_110 = types.InlineKeyboardButton("Song 🇦🇿", url='t.me/Songazbot')
+			button_110 = types.InlineKeyboardButton("Song", url='t.me/Songazbot')
 
 			markup_11.add(button_110)
 

@@ -72,8 +72,9 @@ def callback(call):
 			button_44 = types.InlineKeyboardButton("Delta Game", url='t.me/deltagameazbot')
 			button_45 = types.InlineKeyboardButton("Chameleon Bot", url='t.me/chameleongame_bot')
 			button_46 = types.InlineKeyboardButton("Tic Tac Toe Bot", url='t.me/xoBot')
+			button_47 = types.InlineKeyboardButton("Hand Cricket Bot", url='t.me/HandCricket_Bot')
 
-			markup_4.add(button_41, button_42, button_43, button_44, button_45, button_46)
+			markup_4.add(button_41, button_42, button_43, button_44, button_45, button_46, button_47)
 
 			bot.send_message(call.message.chat.id, 'Game Bots', reply_markup=markup_4)
 		elif call.data == 'killer':

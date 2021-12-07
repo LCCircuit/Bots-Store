@@ -32,6 +32,7 @@ def button_bot(message):
 	button_0 = types.InlineKeyboardButton("Bot Developing Bots", callback_data='botset')
 	button_11 = types.InlineKeyboardButton("Info Bots", callback_data='info')
 	button_12 = types.InlineKeyboardButton("Privacy Bots", callback_data='private')
+	button_13 = types.InlineKeyboardButton("Music Bots", callback_data='music')
 
 
 	markup_1.add(button_3, button_4, button_5, button_6, button_7, button_8, button_9, button_0, button_11, button_12)
@@ -163,5 +164,14 @@ def callback(call):
 			markup_2.add(button_24, button_25, button_26)
 
 			bot.send_message(call.message.chat.id, 'Privacy Bots', reply_markup=markup_2)
+		elif call.data == 'music':
+
+			markup_11 = types.InlineKeyboardMarkup(row_width=3)
+
+			button_110 = types.InlineKeyboardButton("Song 🇦🇿", url='t.me/Songazbot')
+
+			markup_11.add(button_110)
+
+			bot.send_message(call.message.chat.id, 'Music Bots', reply_markup=markup_11)
 
 bot.polling(none_stop=True)

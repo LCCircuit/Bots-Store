@@ -113,8 +113,8 @@ def callback(call):
 			button_81 = types.InlineKeyboardButton("BotFather (Father of all bots)", url='t.me/BotFather')
 			button_82 = types.InlineKeyboardButton("Stickers", url='t.me/Stickers')
 			button_83 = types.InlineKeyboardButton("Tenor GIF Search", url='t.me/gif')
-			button_84 = types.InlineKeyboardButton("Youtube Search", url='t.me/vid')
-			button_85 = types.InlineKeyboardButton("Youtube Bot", url='t.me/youtube')
+			button_84 = types.InlineKeyboardButton("YouTube Search", url='t.me/vid')
+			button_85 = types.InlineKeyboardButton("YouTube Bot", url='t.me/youtube')
 			button_86 = types.InlineKeyboardButton("VoteBot", url='t.me/vote')
 
 			markup_8.add(button_81, button_82, button_83, button_84, button_85, button_86)

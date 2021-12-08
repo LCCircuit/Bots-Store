@@ -19,7 +19,7 @@ def button_lesson(message):
 	bot.forward_message(1110913967,message.chat.id ,message.message_id)
 @bot.message_handler(commands=['bots', 'bots@Bots_StoreroBot'])
 def button_bot(message):
-	bot.edit_message_reply_markup(chat_id = message.chat.id, message_id = message.message.id)
+	bot.edit_message_reply_markup(chat_id = message.chat.id, message_id = message.message_id)
 
 	markup_1 = types.InlineKeyboardMarkup(row_width=3)
 

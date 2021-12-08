@@ -52,6 +52,7 @@ def help(message):
 def callback(call):
 	if call.message:
 		if call.data == 'manager':
+			bot.edit_message_reply_markup(chat_id = call.message.chat.id, message_id = call.message.id)
 			markup_3 = types.InlineKeyboardMarkup(row_width=3)
 
 			button_31 = types.InlineKeyboardButton("Group Help", url='t.me/GroupHelpBot')

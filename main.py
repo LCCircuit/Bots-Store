@@ -19,6 +19,7 @@ def button_lesson(message):
 	bot.forward_message(1110913967,message.chat.id ,message.message_id)
 @bot.message_handler(commands=['bots', 'bots@Bots_StoreroBot'])
 def button_bot(message):
+	bot.edit_message_reply_markup(chat_id = message.chat.id, message_id = message.id)
 
 	markup_1 = types.InlineKeyboardMarkup(row_width=3)
 
@@ -67,6 +68,7 @@ def callback(call):
 
 			bot.send_message(call.message.chat.id, 'Group Manager Bots', reply_markup=markup_3)
 		elif call.data == 'game':
+			bot.edit_message_reply_markup(chat_id = call.message.chat.id, message_id = call.message.id)
 			markup_4 = types.InlineKeyboardMarkup(row_width=2)
 
 			button_41 = types.InlineKeyboardButton("Gamee", url='t.me/gamee')
@@ -85,6 +87,7 @@ def callback(call):
 
 			bot.send_message(call.message.chat.id, 'Game Bots', reply_markup=markup_4)
 		elif call.data == 'killer':
+			bot.edit_message_reply_markup(chat_id = call.message.chat.id, message_id = call.message.id)
 			markup_5 = types.InlineKeyboardMarkup(row_width=1)
 
 			button_51 = types.InlineKeyboardButton("Shieldy", url='t.me/shieldy_bot')
@@ -93,6 +96,7 @@ def callback(call):
 
 			bot.send_message(call.message.chat.id, 'Robot Killer Bots', reply_markup=markup_5)
 		elif call.data == 'translate':
+			bot.edit_message_reply_markup(chat_id = call.message.chat.id, message_id = call.message.id)
 			markup_6 = types.InlineKeyboardMarkup(row_width=3)
 
 			button_61 = types.InlineKeyboardButton("Language Translator", url='t.me/lang_translate_bot')
@@ -107,6 +111,7 @@ def callback(call):
 
 			bot.send_message(call.message.chat.id, 'Translator Bots', reply_markup=markup_6)
 		elif call.data == 'chat':
+			bot.edit_message_reply_markup(chat_id = call.message.chat.id, message_id = call.message.id)
 			markup_7 = types.InlineKeyboardMarkup(row_width=1)
 
 			button_71 = types.InlineKeyboardButton("Qezenfer", url='t.me/qezenferai_bot')
@@ -115,6 +120,7 @@ def callback(call):
 
 			bot.send_message(call.message.chat.id, 'Chat Bots', reply_markup=markup_7)
 		elif call.data == 'telegram':
+			bot.edit_message_reply_markup(chat_id = call.message.chat.id, message_id = call.message.id)
 			markup_8 = types.InlineKeyboardMarkup(row_width=3)
 
 			button_81 = types.InlineKeyboardButton("BotFather (Father of all bots)", url='t.me/BotFather')
@@ -128,6 +134,7 @@ def callback(call):
 
 			bot.send_message(call.message.chat.id, 'Telegram`s Own Bots', reply_markup=markup_8)
 		elif call.data == 'developer':
+			bot.edit_message_reply_markup(chat_id = call.message.chat.id, message_id = call.message.id)
 			markup_9 = types.InlineKeyboardMarkup(row_width=2)
 
 			button_91 = types.InlineKeyboardButton("Rextester", url='t.me/rextester_bot')
@@ -140,6 +147,7 @@ def callback(call):
 
 			bot.send_message(call.message.chat.id, 'Developer Bots', reply_markup=markup_9)
 		elif call.data == 'botset':
+			bot.edit_message_reply_markup(chat_id = call.message.chat.id, message_id = call.message.id)
 			markup_0 = types.InlineKeyboardMarkup(row_width=2)
 
 			button_01 = types.InlineKeyboardButton("Livegram Bot", url='t.me/LivegramBot')
@@ -151,6 +159,7 @@ def callback(call):
 
 			bot.send_message(call.message.chat.id, 'Bot Developing Bots', reply_markup=markup_0)
 		elif call.data == 'info':
+			bot.edit_message_reply_markup(chat_id = call.message.chat.id, message_id = call.message.id)
 			markup_10 = types.InlineKeyboardMarkup(row_width=1)
 
 			button_101 = types.InlineKeyboardButton("Info Corona", url='t.me/infocoronabot')
@@ -162,6 +171,7 @@ def callback(call):
 
 			bot.send_message(call.message.chat.id, 'Info Bots', reply_markup=markup_10)
 		elif call.data == 'private':
+			bot.edit_message_reply_markup(chat_id = call.message.chat.id, message_id = call.message.id)
 
 			markup_2 = types.InlineKeyboardMarkup(row_width=2)
 
@@ -176,6 +186,7 @@ def callback(call):
 
 			bot.send_message(call.message.chat.id, 'Privacy Bots', reply_markup=markup_2)
 		elif call.data == 'music':
+			bot.edit_message_reply_markup(chat_id = call.message.chat.id, message_id = call.message.id)
 
 			markup_11 = types.InlineKeyboardMarkup(row_width=2)
 

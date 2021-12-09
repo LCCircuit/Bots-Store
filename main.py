@@ -67,7 +67,7 @@ def callback(call):
 			markup_3.add(button_31, button_32, button_33, button_34, button_35, button_36, button_37)
 
 			bot.send_message(call.message.chat.id, 'Group Manager Bots', reply_markup=markup_3)
-		if call.data == 'backmanager':
+		elif call.data == 'backmanager':
 			bot.send_message(message.chat.id, 'Hi everyone')
 		elif call.data == 'game':
 			bot.edit_message_reply_markup(chat_id = call.message.chat.id, message_id = call.message.id)

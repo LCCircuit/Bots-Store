@@ -61,11 +61,14 @@ def callback(call):
 			button_34 = types.InlineKeyboardButton("Marie", url='t.me/BanhammerMarie_bot')
 			button_35 = types.InlineKeyboardButton("Katrina", url='t.me/nicksizbot')
 			button_36 = types.InlineKeyboardButton("Controller Bot", url='t.me/ControllerBot')
+			button_37 = types.InlineKeyboardButton("<< Back to Bot Categories",callback_data = 'backmanager')
 			
 
-			markup_3.add(button_31, button_32, button_33, button_34, button_35, button_36)
+			markup_3.add(button_31, button_32, button_33, button_34, button_35, button_36, button_37)
 
 			bot.send_message(call.message.chat.id, 'Group Manager Bots', reply_markup=markup_3)
+			if call.data == 'backmanager':
+				bot.send_message(message.chat.id, 'Hi everyone')
 		elif call.data == 'game':
 			bot.edit_message_reply_markup(chat_id = call.message.chat.id, message_id = call.message.id)
 			markup_4 = types.InlineKeyboardMarkup(row_width=2)

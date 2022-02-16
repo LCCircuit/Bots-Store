@@ -134,6 +134,7 @@ def callback(call):
 			button_84 = types.InlineKeyboardButton("YouTube Search", url='t.me/vid')
 			button_85 = types.InlineKeyboardButton("YouTube Bot", url='t.me/youtube')
 			button_86 = types.InlineKeyboardButton("VoteBot", url='t.me/vote')
+			button_87 = types.InlineKeyboardButton("Jobs Bot", url='t.me/jobs_bot')
 
 			markup_8.add(button_81, button_82, button_83, button_84, button_85, button_86)
 

@@ -119,7 +119,7 @@ def callback(call):
 			markup_7 = types.InlineKeyboardMarkup(row_width=1)
 
 			button_71 = types.InlineKeyboardButton("Qezenfer", url='t.me/qezenferai_bot')
-			button_72 = types.InlineKeyboardButton("Paradise Chat Bot💬", url=t.me/paradisechatbot)
+			button_72 = types.InlineKeyboardButton("Paradise Chat Bot💬", url='t.me/paradisechatbot')
 
 			markup_7.add(button_71,button_72)
 
@@ -186,8 +186,9 @@ def callback(call):
 			button_27 = types.InlineKeyboardButton("Strong Password Generator", url='t.me/strongpasswordgenerator_bot')
 			button_28 = types.InlineKeyboardButton("Inline Info Username", url='t.me/usinfobot')
 			button_29 = types.InlineKeyboardButton("GetIDs Bot", url='t.me/getidsbot')
+			button_us = types.InlineKeyboardButton("userinfobot", url='t.me/userinfobot')
 
-			markup_2.add(button_24, button_25, button_26, button_27, button_28, button_29)
+			markup_2.add(button_24, button_25, button_26, button_27, button_28, button_29, button_us)
 
 			bot.send_message(call.message.chat.id, 'Privacy Bots', reply_markup=markup_2)
 		elif call.data == 'music':

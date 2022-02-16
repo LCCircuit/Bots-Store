@@ -42,7 +42,7 @@ def button_bot(message):
 
 @bot.message_handler(commands=['version', 'version@Bots_StoreroBot'])
 def version(message):
-	bot.send_message(message.chat.id, 'Bot version: 1.4.4\nCompiler: Python 3.10.0\nRelease date: 15 December 2021If you saw a bug in the bot or you have an idea for the bot,please send your message to @Qarvos')
+	bot.send_message(message.chat.id, 'Bot version: 1.4.6\nCompiler: Python 3.10.0\nRelease date: 16 February 2022\nIn release: -New bots added\n-Minor bugs fixed\nHeya!\nIf you saw a bug in the bot or you have an idea for the bot,please send your message to @Qarvos')
 	bot.delete_message(message.chat.id, message.message_id)
 @bot.message_handler(commands=['help', 'help@Bots_StoreroBot'])
 def help(message):

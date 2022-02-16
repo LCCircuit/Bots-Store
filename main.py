@@ -42,7 +42,7 @@ def button_bot(message):
 
 @bot.message_handler(commands=['version', 'version@Bots_StoreroBot'])
 def version(message):
-	bot.send_message(message.chat.id, 'Bot version: 1.4.4\nCompiler: Python 3.10.0\nIf you saw a bug in the bot or you have an idea for the bot,please send your message to @Qarvos')
+	bot.send_message(message.chat.id, 'Bot version: 1.4.4\nCompiler: Python 3.10.0\nRelease date: 15 December 2021If you saw a bug in the bot or you have an idea for the bot,please send your message to @Qarvos')
 	bot.delete_message(message.chat.id, message.message_id)
 @bot.message_handler(commands=['help', 'help@Bots_StoreroBot'])
 def help(message):
@@ -119,8 +119,9 @@ def callback(call):
 			markup_7 = types.InlineKeyboardMarkup(row_width=1)
 
 			button_71 = types.InlineKeyboardButton("Qezenfer", url='t.me/qezenferai_bot')
+			button_72 = types.InlineKeyboardButton("Paradise Chat Bot💬", url=t.me/paradisechatbot)
 
-			markup_7.add(button_71)
+			markup_7.add(button_71,button_72)
 
 			bot.send_message(call.message.chat.id, 'Chat Bots', reply_markup=markup_7)
 		elif call.data == 'telegram':

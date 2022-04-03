@@ -33,16 +33,17 @@ def button_bot(message):
 	button_11 = types.InlineKeyboardButton("Info Bots", callback_data='info')
 	button_12 = types.InlineKeyboardButton("Privacy Bots", callback_data='private')
 	button_13 = types.InlineKeyboardButton("Music Bots", callback_data='music')
+	button_14 = types.InlineKeyboardButton("Calculating Bots", callback_data='calculate')
 
 
-	markup_1.add(button_3, button_4, button_5, button_6, button_7, button_8, button_9, button_0, button_11, button_12, button_13)
+	markup_1.add(button_3, button_4, button_5, button_6, button_7, button_8, button_9, button_0, button_11, button_12, button_13, button_14)
 
 	bot.send_message(message.chat.id, "          Bot Categories          ", reply_markup=markup_1)
 	bot.delete_message(message.chat.id, message.message_id)
 
 @bot.message_handler(commands=['version', 'version@Bots_StoreroBot'])
 def version(message):
-	bot.send_message(message.chat.id, 'Bot version: 1.4.6\nCompiler: Python 3.10.0\nRelease date: 16 February 2022\nIn release: -New bots added\n-Minor bugs fixed\nHeya!\nIf you saw a bug in the bot or you have an idea for the bot,please send your message to @Qarvos')
+	bot.send_message(message.chat.id, 'Bot version: 1.4.7\nCompiler: Python 3.10.0\nRelease date: 04 April 2022\nIn release: -New bots added\n-New category added\nHeya!\nIf you saw a bug in the bot or you have an idea for the bot,please send your message to @Qarvos')
 	bot.delete_message(message.chat.id, message.message_id)
 @bot.message_handler(commands=['help', 'help@Bots_StoreroBot'])
 def help(message):
@@ -204,5 +205,15 @@ def callback(call):
 			markup_11.add(button_110, button_111)
 
 			bot.send_message(call.message.chat.id, 'Music Bots', reply_markup=markup_11)
+		elif call.data == 'calculate':
+			bot.edit_message_reply_markup(chat_id = call.message.chat.id, message_id = call.message.id)
+
+			markup_12 = types.InlineKeyboardMarkup(row_width=2)
+
+			button_120 = types.InlineKeyboardButton("Console calculator", url='t.me/CalcuBot')
+
+			markup_12.add(button_120)
+
+			bot.send_message(call.message.chat.id, 'Calculating Bots', reply_markup=markup_12)
 
 bot.polling(none_stop=True)

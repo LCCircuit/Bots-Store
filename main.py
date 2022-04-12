@@ -63,7 +63,7 @@ def callback(call):
 			button_34 = types.InlineKeyboardButton("Marie", url='t.me/BanhammerMarie_bot')
 			button_35 = types.InlineKeyboardButton("Katrina", url='t.me/nicksizbot')
 			button_36 = types.InlineKeyboardButton("Controller Bot", url='t.me/ControllerBot')
-			button_37 = types.InlineKeyboardButton("<< Back to Bot Categories",callback_data = 'backmanager')
+			button_37 = types.InlineKeyboardButton("<< Back to Bot Categories",reply_markup=markup_1)
 			button_38 = types.InlineKeyboardButton("Anonymous", url='t.me/anonymous_4everbot')
 			
 

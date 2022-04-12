@@ -177,8 +177,9 @@ def callback(call):
 			button_104 = types.InlineKeyboardButton("Binary Translator", url='t.me/BinaryCodeBot')
 			button_105 = types.InlineKeyboardButton("ETH Gas Fees Tracker", url='t.me/ETHGasFeeTrackerBot')
 			button_106 = types.InlineKryboardButton("Sigh Radar", url='t.me/SighRadarBot')
+			button_107 = types.InlineKeyboardButton("Photo Generator Bot", url='t.me/PhotoGeneratorBot')
 			
-			markup_10.add(button_101, button_102, button_103, button_104, button_105, button_106)
+			markup_10.add(button_101, button_102, button_103, button_104, button_105, button_106, button_107)
 
 			bot.send_message(call.message.chat.id, 'Info Bots', reply_markup=markup_10)
 		elif call.data == 'private':

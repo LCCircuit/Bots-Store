@@ -35,8 +35,9 @@ def button_bot(message):
 	button_13 = types.InlineKeyboardButton("Music Bots", callback_data='music')
 	button_14 = types.InlineKeyboardButton("Calculating Bots", callback_data='calculate')
 	button_15 = types.InlineKeyboardButton("Scanner Bots", callback_data='scan')
+	button_16 = types.InlineKeyboardButton("Converter Bots", callback_data='convert')
 
-	markup_1.add(button_3, button_4, button_5, button_6, button_7, button_8, button_9, button_0, button_11, button_12, button_13, button_14, button_15)
+	markup_1.add(button_3, button_4, button_5, button_6, button_7, button_8, button_9, button_0, button_11, button_12, button_13, button_14, button_15, button_16)
 
 	bot.send_message(message.chat.id, "          Bot Categories          ", reply_markup=markup_1)
 	bot.delete_message(message.chat.id, message.message_id)
@@ -63,9 +64,10 @@ def callback(call):
 			button_35 = types.InlineKeyboardButton("Katrina", url='t.me/nicksizbot')
 			button_36 = types.InlineKeyboardButton("Controller Bot", url='t.me/ControllerBot')
 			button_37 = types.InlineKeyboardButton("<< Back to Bot Categories",callback_data = 'backmanager')
+			button_38 = types.InlineKeyboardButton("Anonymous", url='t.me/anonymous_4everbot')
 			
 
-			markup_3.add(button_31, button_32, button_33, button_34, button_35, button_36, button_37)
+			markup_3.add(button_31, button_32, button_33, button_34, button_35, button_36, button_37, button_38)
 
 			bot.send_message(call.message.chat.id, 'Group Manager Bots', reply_markup=markup_3)
 		elif call.data == 'backmanager':
@@ -167,15 +169,16 @@ def callback(call):
 			bot.send_message(call.message.chat.id, 'Bot Developing Bots', reply_markup=markup_0)
 		elif call.data == 'info':
 			bot.edit_message_reply_markup(chat_id = call.message.chat.id, message_id = call.message.id)
-			markup_10 = types.InlineKeyboardMarkup(row_width=1)
+			markup_10 = types.InlineKeyboardMarkup(row_width=2)
 
 			button_101 = types.InlineKeyboardButton("Info Corona", url='t.me/infocoronabot')
 			button_102 = types.InlineKeyboardButton("Döviz Bot", url='t.me/DovizRobot')
 			button_103 = types.InlineKeyboardButton("Weather", url='t.me/the_weather_info_bot')
 			button_104 = types.InlineKeyboardButton("Binary Translator", url='t.me/BinaryCodeBot')
 			button_105 = types.InlineKeyboardButton("ETH Gas Fees Tracker", url='t.me/ETHGasFeeTrackerBot')
+			button_106 = types.InlineKryboardButton("Sigh Radar", url='t.me/SighRadarBot')
 			
-			markup_10.add(button_101, button_102, button_103, button_104, button_105)
+			markup_10.add(button_101, button_102, button_103, button_104, button_105, button_106)
 
 			bot.send_message(call.message.chat.id, 'Info Bots', reply_markup=markup_10)
 		elif call.data == 'private':
@@ -224,7 +227,19 @@ def callback(call):
 
 			markup_13.add(button_130)
 
-			bot.send_message(call.message.chat.id, 'Scanner Bots', reply_markup=markup_12)
+			bot.send_message(call.message.chat.id, 'Scanner Bots', reply_markup=markup_13)
+
+		elif call.data == 'convert':
+		
+			bot.edit_message_reply_markup(chat_id = call.message.chat.id, message_id = call.message.id)
+
+			markup_14 = types.InlineKeyboardMarkup(row_width=1)
+
+			button_140 = types.InlineKeyboardButton("Text to Speech Bot", url='t.me/TextTSBot')
+
+			markup_14.add(button_140)
+
+			bot.send_message(call.message.chat.id, 'Converter Bots', reply_markup=markup_14)
 
 
 bot.polling(none_stop=True)

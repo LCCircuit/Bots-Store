@@ -34,9 +34,9 @@ def button_bot(message):
 	button_12 = types.InlineKeyboardButton("Privacy Bots", callback_data='private')
 	button_13 = types.InlineKeyboardButton("Music Bots", callback_data='music')
 	button_14 = types.InlineKeyboardButton("Calculating Bots", callback_data='calculate')
+	button_15 = types.InlineKeyboardButton("Scanner Bots", callback_data='scan')
 
-
-	markup_1.add(button_3, button_4, button_5, button_6, button_7, button_8, button_9, button_0, button_11, button_12, button_13, button_14)
+	markup_1.add(button_3, button_4, button_5, button_6, button_7, button_8, button_9, button_0, button_11, button_12, button_13, button_14, button_15)
 
 	bot.send_message(message.chat.id, "          Bot Categories          ", reply_markup=markup_1)
 	bot.delete_message(message.chat.id, message.message_id)
@@ -215,5 +215,16 @@ def callback(call):
 			markup_12.add(button_120)
 
 			bot.send_message(call.message.chat.id, 'Calculating Bots', reply_markup=markup_12)
+		elif call.data == 'scan':
+			bot.edit_message_reply_markup(chat_id = call.message.chat.id, message_id = call.message.id)
+			
+			markup_13 = types.InlineKeyboardMarkup(row_width=2)
+			
+			button_130 = types.InlineKeyboardButton("CodeScan - QR & Barcode Reader/Generator", url='t.me/CodeScanBot')
+
+			markup_13.add(button_130)
+
+			bot.send_message(call.message.chat.id, 'Scanner Bots', reply_markup=markup_12)
+
 
 bot.polling(none_stop=True)

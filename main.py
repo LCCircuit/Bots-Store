@@ -243,4 +243,4 @@ def callback(call):
 			bot.send_message(call.message.chat.id, 'Converter Bots', reply_markup=markup_14)
 
 
-bot.polling(none_stop=True)
+bot.infinite_polling()

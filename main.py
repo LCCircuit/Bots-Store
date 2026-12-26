@@ -2,7 +2,7 @@ import telebot
 from telebot import types
 import time
 
-bot = telebot.TeleBot('2138053385:AAE--fl0xql5_ntciabdpg59UHSXB3jyUnU')
+bot = telebot.TeleBot('API_TOKEN')
 
 @bot.message_handler(commands=['start', 'start@Bots_StoreroBot'])
 def button_lesson(message):
